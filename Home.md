@@ -10,7 +10,7 @@ column name     | data type | details
 `username  `      | string    | not null, indexed, unique
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
-`email  `         | string    | not null, indexed, unique
+`email  `         | string    | not null, unique
 `location  `      | string    | not null
 `image_url  `     | string    | 
 
