@@ -19,5 +19,4 @@ column name     | data type | details
 - `has_many` comments
 - `has_many` likes
 - `has_many` playlist_songs (`through` playlists)
-- `has_many` authored reviews
 --- 
