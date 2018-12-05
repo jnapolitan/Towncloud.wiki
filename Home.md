@@ -18,3 +18,23 @@ column name     | data type | details
 - `has_many` likes
 - `has_many` playlist_songs (`through` playlists)
 --- 
+
+## `songs`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`user_id `        | integer   | not null, foreign key
+`title  `         | string    | not null, indexed
+`genre`           | string    | not null
+`description`     | text      | 
+`image_url  `     | string    | not null, unique
+`audio_url  `     | string    | not null, unique
+
+- `has_many` comments
+- `has_many` likes
+- `has_many` playlist_songs
+- `has_many` playlists (`through` playlist_songs)
+- `has_many` taggings
+- `has_many` tags (`through` taggings)
+- `belongs_to` user
+--- 
