@@ -1,6 +1,7 @@
 # Towncloud
 ## A Soundcloud clone with a focus on local artists
 ### Database schema proposal
+![](https://i.ibb.co/dg2HrMr/Screen-Shot-2018-12-05-at-4-01-35-PM.png)
 ## `users`
 column name     | data type | details
 ----------------|-----------|-----------------------
