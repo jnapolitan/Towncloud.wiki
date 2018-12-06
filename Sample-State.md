@@ -1,4 +1,4 @@
-## proposal
+### _proposal_
 ```js
 {
   entities: {
