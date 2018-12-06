@@ -57,7 +57,7 @@ column name     | data type | details
 ## `tags`
 column name     | data type | details
 ----------------|-----------|-----------------------
-`id `            |  integer   | not null, primary key
+`id `            |  integer | not null, primary key
 `name `          | string   | not null, foreign key, indexed
 
 #### `associations`
