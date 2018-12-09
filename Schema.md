@@ -26,8 +26,7 @@ column name     | data type | details
 
 #### `associations`
 - `has_many` comments
-- `has_many` taggings
-- `has_many` tags (`through` taggings)
+- `has_one` tag
 - `belongs_to` user
 --- 
 
@@ -44,25 +43,13 @@ column name     | data type | details
 - `belongs_to` song
 --- 
 
-## `taggings`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `            |  integer   | not null, primary key
-`song_id `       | integer   | not null, foreign key, indexed
-`tag_id `        | integer   | not null, foreign key, indexed
-
-#### `associations`
-- `belongs_to` song
-- `belongs_to` tag
---- 
 
 ## `tags`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `            |  integer | not null, primary key
-`name `          | string   | not null, foreign key, indexed
+`song_id `       |  integer | not null, foreign key
+`name `          | string   | not null
 
 #### `associations`
-- `has_many` taggings
-- `has_many` songs (`through` taggings)
---- 
+- `belongs_to` song
