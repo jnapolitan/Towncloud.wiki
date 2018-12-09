@@ -18,7 +18,7 @@
 `users` mapped as `artists`
 * `/artists`
   * `ArtistIndex`
-    * `ArtistIndexItem` - returns relevant artists (filtered by location and genre in `data`/`params`)
+    * `ArtistIndexItem` - returns relevant artists (filtered by location and tag in `data`/`params`)
 * `/artists/new`
   * `ArtistForm`
 * `/artists/:artistId`
@@ -30,7 +30,7 @@
 ---
 * `/songs`
   * `SongIndex` 
-    * `SongIndexItem` - returns relevant songs (filtered by location in reverse chron)
+    * `SongIndexItem` - returns relevant songs (filtered by location and tag in `data`/`params`)
 * `/songs/new`
   * `SongForm`
 * `/songs/:songId`
