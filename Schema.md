@@ -23,10 +23,10 @@ column name     | data type | details
 `title  `         | string    | not null, indexed
 `genre`           | string    | not null
 `description`     | text      | 
+`tag`             | text      | 
 
 #### `associations`
 - `has_many` comments
-- `has_one` tag
 - `belongs_to` user
 --- 
 
@@ -42,14 +42,3 @@ column name     | data type | details
 - `belongs_to` user
 - `belongs_to` song
 --- 
-
-
-## `tags`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `            |  integer | not null, primary key
-`song_id `       |  integer | not null, foreign key
-`name `          | string   | not null
-
-#### `associations`
-- `belongs_to` song
