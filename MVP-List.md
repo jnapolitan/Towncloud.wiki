@@ -1,4 +1,4 @@
-This Soundcloud clone is an application that allows users to create/upload songs with a location filter that enables a focus on local artists in a user's area. Users can also browse and listen to any song and filter by tag.
+This Soundcloud clone is an application that allows users to create/upload songs with a location feature that enables a focus on local artists in any user's given area. Users can also browse and listen to any song, as well as filter by tag.
 
 1. ###  Hosting on Heroku (12/10/2018)
 
