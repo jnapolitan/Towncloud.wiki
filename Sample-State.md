@@ -46,28 +46,6 @@
             body: "This song hurts my ears. Maybe try a salad for lunch instead?"
           }
         },
-      taggings: {
-          1: {
-            id: 1,
-            song_id: 2,
-            tag_id: 1
-          },
-          2: {
-            id: 2,
-            song_id: 1,
-            tag_id: 2
-          }
-        },
-      tags: {
-          1: {
-            id: 1,
-            name: "burritocore"
-          },
-          2: {
-            id: 2,
-            name: "dramatic"
-          }
-      },
       ui: {
          loading: true/false,
          songPlaybackProgressBar: percentComplete
