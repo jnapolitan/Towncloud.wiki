@@ -31,3 +31,13 @@ This Soundcloud clone is an application that allows users to create/upload songs
 * Every user has a page with their bio, location, picture, and any songs they've created
 * Logged in users can edit their own page
 * Anyone can view a user's page
+
+7. ### BONUS: Waveforms (12/20/2018, 1 day)
+
+* SongShow component displays waveform that acts as progress bar 
+* Waveforms are automatically generated upon song creation
+
+8. ### BOUNUS: Likes (12/21/2018, 1 day)
+
+* Logged in users can like any song
+* Any users can see the number of likes a song has
