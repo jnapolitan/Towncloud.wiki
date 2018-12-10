@@ -20,7 +20,3 @@
 ## `comments`
 * `POST /api/songs/:id/comments` - creates a comment
 * `DELETE /api/comments/:id` - removes a comment
-
-## `tags`
-* `POST /api/songs/:id/tags` - creates a tag
-* `DELETE /api/tags/:id` - removes a tag
