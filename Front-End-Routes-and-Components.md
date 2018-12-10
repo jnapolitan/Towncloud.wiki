@@ -35,18 +35,10 @@
   * `SongForm`
 * `/songs/:songId`
   * `SongShow`
+  * `CommentIndex`
+    * `CommentIndexItem` - returns comments that belong to the `songId`
 * `/songs/:songId/edit`
    * `SongForm`
----
-* `/tags`
-  * `TagIndex` 
-    * `TagIndexItem`
-* `/tags/new`
-  * `Tag`
-* `/tags/:songId`
-  * `TagShow`
-* `/tags/:tagId/edit`
-   * `TagForm`
 ---
 * `/users/:userId`
   * `ProfileComponent`
