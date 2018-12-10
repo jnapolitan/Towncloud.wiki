@@ -1,5 +1,5 @@
 
-![schema-graphic](http://i68.tinypic.com/2qjklko.png)
+![schema-graphic](http://i66.tinypic.com/214a6qc.png)
 ## `users`
 column name     | data type | details
 ----------------|-----------|-----------------------
