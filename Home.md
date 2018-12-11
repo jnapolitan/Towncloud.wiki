@@ -1,7 +1,7 @@
 # Towncloud
 ## A Soundcloud clone with a focus on local artists
-* [https://github.com/jnapolitan/Towncloud/wiki/MVP-List](MVP)
-* [Schem](https://github.com/jnapolitan/Towncloud/wiki/Schema)
+* [MVP](https://github.com/jnapolitan/Towncloud/wiki/MVP-List)
+* [Schema](https://github.com/jnapolitan/Towncloud/wiki/Schema)
 * [Sample State](https://github.com/jnapolitan/Towncloud/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/jnapolitan/Towncloud/wiki/Frontend-Routes-and-Components)
 * [Backend Routes](https://github.com/jnapolitan/Towncloud/wiki/Backend-Routes)
