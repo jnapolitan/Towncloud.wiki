@@ -4,7 +4,7 @@
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`email  `         | string    | not null, unique
+`email  `         | string    | not null, indexed, unique
 `username  `      | string    | not null, indexed, unique
 `location  `      | string    | not null
 `password_digest` | string    | not null
