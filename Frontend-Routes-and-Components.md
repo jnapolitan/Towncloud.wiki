@@ -40,7 +40,7 @@
 * `/songs/:songId/edit`
    * `SongForm`
 ---
-* `/users/:userId`
+* `/artists/:artistId`
   * `ProfileComponent`
     * `SongIndex`
       * `SongIndexItem`
