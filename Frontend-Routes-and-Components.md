@@ -7,12 +7,12 @@
       * `Footer`
  ---
 ##### The following routes will be defined in `App`. Their corresponding components will be rendered between `NavBar` and `Footer`.
-* `/`
+* `/splash`
   * `Splash`
 ---
-* `/login`
+* `/splash/login`
   * `SessionForm`
-* `/signup`
+* `/splash/signup`
   * `SessionForm`
 ---
 `users` mapped as `artists`
