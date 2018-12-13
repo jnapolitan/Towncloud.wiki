@@ -23,7 +23,6 @@ column name     | data type | details
 `title  `         | string    | not null, indexed
 `genre`           | string    | not null
 `description`     | text      | 
-`tag`             | text      | 
 
 #### `associations`
 - `has_many` comments
