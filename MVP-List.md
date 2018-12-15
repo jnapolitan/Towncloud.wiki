@@ -11,7 +11,7 @@ This Soundcloud clone is an application that allows users to create/upload songs
 
 3. ### Songs (CRUD) (12/14/2018, 2 days)
 
-* Logged-in users can create songs with an image
+* Logged-in users can create songs with an image and audio file
 * Anyone can browse to songs
 * Logged-in users can edit their songs
 * Logged-in users can delete their songs
