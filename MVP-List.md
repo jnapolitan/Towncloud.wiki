@@ -13,8 +13,8 @@ This Soundcloud clone is an application that allows users to create/upload songs
 
 * Logged-in users can create songs with an image and audio file
 * Logged-in users can browse songs
-* Logged-in users can edit their songs
-* Logged-in users can delete their songs
+* Logged-in users can edit their own songs
+* Logged-in users can delete their own songs
 * Error handling and styling
 
 4. ### Song playbar (12/18/2018, 2 days)
