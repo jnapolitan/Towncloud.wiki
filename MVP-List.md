@@ -21,7 +21,7 @@ This Soundcloud clone is an application that allows users to create/upload songs
 
 * Song plays continuously while browsing
 * Progress bar updates with time signatures
-* Play, pause, next song and previous song buttons / functionality
+* Play, pause buttons / functionality
 * Error handling and styling
 
 5. ### Comments (12/19/2018, 0.5 days)
